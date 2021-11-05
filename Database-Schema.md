@@ -1,1 +1,1 @@
-Link to schema
+![](https://i.imgur.com/d1CKaDG.png}
