@@ -1,1 +1,1 @@
-![](https://i.imgur.com/d1CKaDG.png}
+![Database Schema Diagram](https://i.imgur.com/d1CKaDG.png)
