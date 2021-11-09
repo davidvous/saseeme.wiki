@@ -1,1 +1,1 @@
-![Database Schema Diagram](https://i.imgur.com/d1CKaDG.png)
+![Database Schema Diagram](https://cdn.discordapp.com/attachments/907133739128217621/907613140106240010/unknown.png)
