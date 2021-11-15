@@ -17,3 +17,18 @@
 | description   | text      |
 | createdAt     | timestamp |
 | updatedAt     | timestamp |
+
+| restaurants |           |
+|-------------|-----------|
+| id          | integer   |
+| user_id     | integer   |
+| title       | varchar   |
+| address     | varchar   |
+| city        | varchar   |
+| state       | varchar   |
+| zipCode     | varchar   |
+| country     | varchar   |
+| lat         | decimal   |
+| lng         | decimal   |
+| createdAt   | timestamp |
+| updatedAt   | timestamp |
