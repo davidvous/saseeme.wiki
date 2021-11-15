@@ -6,3 +6,14 @@
 | hashedPassword | varchar   |
 | createdAt      | timestamp |
 | updatedAt      | timestamp |
+
+| food          |           |
+|---------------|-----------|
+| id            | integer   |
+| user_id       | integer   |
+| restaurant_id | integer   |
+| name          | varchar   |
+| imageUrl      | varchar   |
+| description   | text      |
+| createdAt     | timestamp |
+| updatedAt     | timestamp |
