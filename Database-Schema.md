@@ -32,3 +32,12 @@
 | lng         | decimal   |
 | createdAt   | timestamp |
 | updatedAt   | timestamp |
+
+| checkin   |           |
+|-----------|-----------|
+| id        | integer   |
+| user_id   | integer   |
+| food_id   | integer   |
+| comment   | text      |
+| createdAt | timestamp |
+| updatedAt | timestamp |
