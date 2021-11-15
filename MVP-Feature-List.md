@@ -6,25 +6,36 @@
 
 ### 2. Hosting on Heroku
 
-### 3. Restaurants
-- Checkins
-- - Users can checkin to a restaurant.
-- Comments on checkins
-- - Users can comment on their checkin.
-- Food Dishes
-- - Users can specify what food dishes they ordered and also enter an associated picture.
+### 3. New Account creation, login, and demo login
+- Users can sign up, login, and also log out
+- There is an available demo user login
+- Users cannot use specific features such as creating a check-in, food dish, or restaurant without logging in
 
-### 4. Locations
-- Each food dish is from a restaurant with a corresponding location.
+### 4. Food Dishes
+- Logged in users can create new food dishes
+- Logged in users can view their own and all food dishes
+- Logged in users can edit their food dishes
+- Logged in users can delete their food dishes
 
-### 5. Users
-- Each user has an individual profile.
-- Each profile also has a review feed that will show recent food dish reviews in chronologically descending order.
+### 5. Checkins
+- Logged in users can view their Checkins
+- Logged in users can create new Checkins
+  - Only after they have been properly associated with a food dish
+- Logged in users can delete their Checkins
+- Logged in users can edit their Checkins
+
+### 6. Restaurants
+- Logged in users can view available restaurants
+- Logged in users can add new restaurants
+
+### 7. Bonus - User(Profiles)
+- Logged in users have individualized profiles with a profile image and settings that can be altered
+
+### 8; Friendships
+- Logged in users can connect with each other as friends
 
 ### Additional features for consideration
-- Bonus: Friendships
 - Bonus: Search
-- Bonus: Venues
 - Bonus: Badges
 - Bonus: AWS Upload
 - Bonus: Google Maps
