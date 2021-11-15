@@ -1,1 +1,8 @@
 ![Database Schema Diagram](https://cdn.discordapp.com/attachments/907133739128217621/907613140106240010/unknown.png)
+| Users          |           |   |   |   |
+|----------------|-----------|---|---|---|
+| id             | int       |   |   |   |
+| email          | varchar   |   |   |   |
+| hashedPassword | varchar   |   |   |   |
+| createdAt      | timestamp |   |   |   |
+| updatedAt      | timestamp |   |   |   |
